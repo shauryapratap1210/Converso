@@ -1,6 +1,6 @@
 // Middleware to protect routes
 import jwt from "jsonwebtoken";
-import User from "../models/user.model.js";
+import User from "../models/User.js";
 
 
 export const protectRoute = async (req, res) => {
